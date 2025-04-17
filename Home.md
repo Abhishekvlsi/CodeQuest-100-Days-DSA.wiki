@@ -1,174 +1,80 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CodeQuest: The Ultimate 100-Day DSA Challenge</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            margin: 20px;
-            color: #333;
-        }
-        h1, h2, h3 {
-            color: #0044cc;
-        }
-        .event-section {
-            margin-bottom: 30px;
-        }
-        .event-section p, .event-section ul {
-            margin-left: 20px;
-        }
-        .table {
-            width: 100%;
-            border-collapse: collapse;
-        }
-        .table th, .table td {
-            border: 1px solid #ccc;
-            padding: 8px;
-            text-align: left;
-        }
-        .table th {
-            background-color: #f4f4f4;
-        }
-        .highlight {
-            font-weight: bold;
-            color: #ff6347;
-        }
-    </style>
-</head>
-<body>
+# 📈 CodeQuest: The Ultimate 100-Day DSA Challenge
 
-    <h1>📈 CodeQuest: The Ultimate 100-Day DSA Challenge</h1>
-    <p><strong>🚀 Open to All, Exclusive Rewards for Techtronica Members</strong><br>
-    🔹 Hosted by Code-e-phobia Club under Techtronica Society, Department of ECE, GLA University</p>
-    <p><strong>💡 Code Every Day, Build Your Future!</strong></p>
+🚀 **Open to All, Exclusive Rewards for Techtronica Members**  
+🔹 **Hosted by Code-e-phobia Club** under **Techtronica Society, Department of ECE, GLA University**  
 
-    <hr>
+**💡 Code Every Day, Build Your Future!**
 
-    <section class="event-section">
-        <h2>🏆 About CodeQuest</h2>
-        <p>CodeQuest is a <strong>100-day open coding challenge</strong> designed to help students master <strong>Data Structures & Algorithms (DSA)</strong> through consistent problem-solving.</p>
-        <ul>
-            <li>✅ <strong>Everyone</strong> can participate, code, and learn!</li>
-            <li>✅ <strong>Techtronica members</strong> get <strong>exclusive perks</strong> like rewards & leaderboard recognition.</li>
-        </ul>
-    </section>
+---
 
-    <section class="event-section">
-        <h2>🎯 Event Structure</h2>
-        <ul>
-            <li>📚 <strong>Daily DSA Challenges</strong> – Problems posted on GitHub & LinkedIn at <strong>12 AM daily</strong>.</li>
-            <li>👨‍🎓 <strong>Mentorship</strong> – Get guidance from <strong>expert mentors</strong>.</li>
-            <li>🏅 <strong>Win Rewards</strong> – Top <strong>3 Techtronica members</strong> get exciting prizes!</li>
-            <li>📝 <strong>E-Certificates</strong> – Available for <strong>all active participants</strong>.</li>
-            <li>📢 <strong>Weekly Leaderboard</strong> – Featuring <strong>top coders from all participants</strong>.</li>
-        </ul>
-    </section>
+## 🏆 About CodeQuest  
+CodeQuest is a **100-day open coding challenge** designed to help students master **Data Structures & Algorithms (DSA)** through consistent problem-solving.  
 
-    <section class="event-section">
-        <h2>📝 Who Can Participate?</h2>
-        <table class="table">
-            <tr>
-                <th>Participants</th>
-                <th>Access to Problems</th>
-                <th>Eligible for Rewards</th>
-                <th>E-Certificates</th>
-                <th>Leaderboard Recognition</th>
-            </tr>
-            <tr>
-                <td><strong>Techtronica Members</strong></td>
-                <td>✅ Yes</td>
-                <td>✅ Yes</td>
-                <td>✅ Yes</td>
-                <td>✅ Yes</td>
-            </tr>
-            <tr>
-                <td><strong>Non-Members</strong></td>
-                <td>✅ Yes</td>
-                <td>❌ No</td>
-                <td>✅ Yes</td>
-                <td>✅ Yes</td>
-            </tr>
-        </table>
-        <p><strong>📌 Note:</strong> Rewards are exclusive to <strong>Techtronica Society members</strong>, but <strong>everyone can participate</strong>, practice, and earn certificates!</p>
-    </section>
+✅ **Everyone** can participate, code, and learn!  
+✅ **Techtronica members** get **exclusive perks** like rewards & leaderboard recognition.  
 
-    <section class="event-section">
-        <h2>🏅 How Are Winners Decided?</h2>
-        <ul>
-            <li>1️⃣ <strong>Daily Participation</strong> – Consistently solving problems.</li>
-            <li>2️⃣ <strong>Code Quality & Optimization</strong> – Submitting efficient & well-documented solutions.</li>
-            <li>3️⃣ <strong>Leaderboard Performance</strong> – Based on GitHub submissions & accuracy.</li>
-            <li>4️⃣ <strong>Weekly Streak Bonus</strong> – Earn extra points for continuous participation.</li>
-        </ul>
-        <p>🏆 <strong>Final winners will be selected based on cumulative performance.</strong></p>
-    </section>
+---  
 
-    <section class="event-section">
-        <h2>📝 Scoring System</h2>
-        <ul>
-            <li><strong>Daily Problem Solving:</strong> +2 points per correctly solved problem.</li>
-            <li><strong>Code Quality & Optimization:</strong> +1 point for well-documented & optimized code.</li>
-            <li><strong>Social Media Posting:</strong> +0.5 points per day for posting progress with <strong>#TechtronicaCodeChallenge</strong>.</li>
-            <li><strong>Weekly Streak Bonus:</strong> +3 points for completing all 7 daily problems in a week.</li>
-            <li><strong>Copied Code Penalty:</strong> -5 points if plagiarism is detected.</li>
-        </ul>
-        <h3>📊 Example Scoring for a Week:</h3>
-        <table class="table">
-            <tr>
-                <th>Participant</th>
-                <th>Days Solved</th>
-                <th>Code Quality</th>
-                <th>Social Media Posts</th>
-                <th>Weekly Streak</th>
-                <th>Plagiarism Penalty</th>
-                <th>Total Score</th>
-            </tr>
-            <tr>
-                <td><strong>Amit</strong></td>
-                <td>7</td>
-                <td>5</td>
-                <td>4</td>
-                <td>✅ +3</td>
-                <td>❌ 0</td>
-                <td><strong>22.5</strong></td>
-            </tr>
-            <tr>
-                <td><strong>Sneha</strong></td>
-                <td>5</td>
-                <td>4</td>
-                <td>3</td>
-                <td>❌ 0</td>
-                <td>❌ 0</td>
-                <td><strong>15.5</strong></td>
-            </tr>
-            <tr>
-                <td><strong>Raj</strong></td>
-                <td>7</td>
-                <td>6</td>
-                <td>6</td>
-                <td>✅ +3</td>
-                <td>✅ -5</td>
-                <td><strong>19.5</strong></td>
-            </tr>
-        </table>
-        <p>🏆 <strong>Top scorers will be featured on our leaderboard!</strong></p>
-    </section>
+## 🎯 Event Structure  
+📚 **Daily DSA Challenges** – Problems posted on GitHub & LinkedIn at **12 AM daily**.  
+👨‍🎓 **Mentorship** – Get guidance from **expert mentors**.  
+🏅 **Win Rewards** – Top **3 Techtronica members** get exciting prizes!  
+📝 **E-Certificates** – Available for **all active participants**.  
+📢 **Weekly Leaderboard** – Featuring **top coders from all participants**.  
 
-    <section class="event-section">
-        <h2>🔗 How to Participate?</h2>
-        <ul>
-            <li>📍 <strong>Sign up & start coding!</strong> Join the challenge by following our GitHub repository.</li>
-            <li>📍 <strong>Submit Your Solutions:</strong> Fork this repository, commit your daily solutions, and create a Pull Request.</li>
-            <li>📍 <strong>Post on Social Media:</strong> Share your progress daily on LinkedIn, Twitter, or Instagram using <strong>#TechtronicaCodeChallenge</strong> and tag Techtronica Society.</li>
-            <li>📍 <strong>Track Your Score:</strong> Stay updated with the weekly leaderboard on GitHub.</li>
-        </ul>
-    </section>
+---  
 
-    <section class="event-section">
-        <h2>📁 Submission Guidelines & Folder Structure</h2>
-        <pre><code>
+## 📝 Who Can Participate?  
+| Participants           | Access to Problems | Eligible for Rewards | E-Certificates | Leaderboard Recognition |  
+|----------------------|-------------------|-------------------|-----------------|---------------------|  
+| **Techtronica Members** | ✅ Yes | ✅ Yes | ✅ Yes | ✅ Yes |  
+| **Non-Members** | ✅ Yes | ❌ No | ✅ Yes | ✅ Yes |  
+
+📌 **Note:** Rewards are exclusive to **Techtronica Society members**, but **everyone can participate, practice, and earn certificates!**  
+
+---  
+
+## 🏅 How Are Winners Decided?  
+1️⃣ **Daily Participation** – Consistently solving problems.  
+2️⃣ **Code Quality & Optimization** – Submitting efficient & well-documented solutions.  
+3️⃣ **Leaderboard Performance** – Based on GitHub submissions & accuracy.  
+4️⃣ **Weekly Streak Bonus** – Earn extra points for continuous participation.
+
+🏆 **Final winners will be selected based on cumulative performance.**  
+
+---  
+
+## 📝 Scoring System  
+- **Daily Problem Solving**: +2 points per correctly solved problem.  
+- **Code Quality & Optimization**: +1 point for well-documented & optimized code.  
+- **Social Media Posting**: +0.5 points per day for posting progress with **#TechtronicaCodeChallenge**.  
+- **Weekly Streak Bonus**: +3 points for completing all 7 daily problems in a week.  
+- **Copied Code Penalty**: -5 points if plagiarism is detected.  
+
+### 📊 Example Scoring for a Week:  
+| Participant | Days Solved | Code Quality | Social Media Posts | Weekly Streak | Plagiarism Penalty | Total Score |  
+|------------|------------|--------------|--------------------|---------------|--------------------|-------------|  
+| **Amit**  | 7 | 5 | 4 | ✅ +3 | ❌ 0 | **22.5** |  
+| **Sneha** | 5 | 4 | 3 | ❌ 0 | ❌ 0 | **15.5** |  
+| **Raj**   | 7 | 6 | 6 | ✅ +3 | ✅ -5 | **19.5** |  
+
+🏆 **Top scorers will be featured on our leaderboard!**  
+
+---  
+
+## 🔗 How to Participate?  
+📍 **Sign up & start coding!** Join the challenge by following our GitHub repository.  
+📍 **Submit Your Solutions:** Fork this repository, commit your daily solutions, and create a Pull Request.  
+📍 **Post on Social Media:** Share your progress daily on LinkedIn, Twitter, or Instagram using **#TechtronicaCodeChallenge** and tag Techtronica Society.  
+📍 **Track Your Score:** Stay updated with the weekly leaderboard on GitHub.  
+
+---  
+
+## 📁 Submission Guidelines & Folder Structure  
+Each participant will create a **personal folder** inside the `submissions/` directory. Every day, they will add a new folder for that day's solution.   
+
+### **Folder & File Structure**
+```bash
 submissions/
    ├── YourName/
    │   ├── Day-1/
@@ -178,34 +84,65 @@ submissions/
    │   │   ├── solution.cpp
    │   ├── Day-3/
    │   │   ├── solution.java
-        </code></pre>
-        <p><strong>Rules:</strong></p>
-        <ul>
-            <li><strong>Only create your folder once</strong> inside <code>submissions/</code>.</li>
-            <li><strong>Each day, add a new subfolder</strong> (<code>Day-1</code>, <code>Day-2</code>, ..., <code>Day-100</code>).</li>
-            <li><strong>Use any programming language.</strong></li>
-        </ul>
-    </section>
+```
+📌 **Rules:**
+- **Only create your folder once** inside `submissions/`.
+- **Each day, add a new subfolder (`Day-1`, `Day-2`, ..., `Day-100`).**
+- **Use any programming language.**  
 
-    <section class="event-section">
-        <h2>🔄 How to Submit Using GitHub Desktop</h2>
-        <ul>
-            <li>1️⃣ <strong>Fork the repository</strong> on GitHub.</li>
-            <li>2️⃣ <strong>Open GitHub Desktop</strong>, click <strong>File > Clone Repository</strong>, and select your forked repository.</li>
-            <li>3️⃣ <strong>Navigate to `submissions/` and create your personal folder</strong> (only once).</li>
-            <li>4️⃣ <strong>Every day, create a new folder inside your personal folder</strong> (<code>Day-1</code>, <code>Day-2</code>, etc.).</li>
-            <li>5️⃣ <strong>Add your solution files</strong> inside the respective day's folder.</li>
-            <li>6️⃣ <strong>Commit your changes</strong> and <strong>push to your repository.</strong></li>
-        </ul>
-    </section>
+---  
 
-    <hr>
+## 🔄 How to Submit Using GitHub Desktop
 
-    <footer>
-        <h2>🎉 Good Luck, Coders!</h2>
-        <p>🔥 Let's make it to the top and claim those rewards!<br>
-        🔗 Follow our updates on <strong>GitHub</strong> and <strong>LinkedIn</strong>.</p>
-    </footer>
+1️⃣ **Fork the repository** on GitHub.  
+2️⃣ **Open GitHub Desktop**, click **File > Clone Repository**, and select your forked repository.  
+3️⃣ **Navigate to `submissions/` and create your personal folder** (only once).  
+4️⃣ **Every day, create a new folder inside your personal folder (`Day-1`, `Day-2`, etc.).**  
+5️⃣ **Add your solution files inside the respective day's folder.**  
+6️⃣ **Open GitHub Desktop, click "Commit", add a meaningful message, and click "Push".**  
+7️⃣ **Go to GitHub and submit a Pull Request.**  
 
-</body>
-</html>
+📢 **Mentors will review your submissions & update the leaderboard!**  
+
+---  
+
+## 🔄 How to Submit Using Git Commands
+```bash
+# Fork the repository and clone your fork
+$ git clone https://github.com/your-username/CodeQuest-100-Days-DSA.git
+$ cd CodeQuest-100-Days-DSA
+
+# Create a new branch for the day's submission
+$ git checkout -b day-1-solution
+
+# Add your solution inside your personal folder
+$ git add .
+$ git commit -m "Added Day 1 solution"
+
+# Push your changes and create a pull request
+$ git push origin day-1-solution
+```
+
+📌 **If you want structured submissions and easier PR reviews ➝ Use a new branch daily (Option 1).**
+
+---  
+
+## 📣 Stay Updated & Get Featured!  
+🔹 Follow **#TechtronicaCodeChallenge** on LinkedIn & Instagram.  
+🔹 Join our **Discord/Telegram** community for daily discussions.  
+🔹 Tag us in your progress posts to get featured!  
+
+---  
+
+### ✨ Hosted By:  
+🚀 **Techtronica Society | Code-e-phobia Club**  
+📍 **Department of ECE, GLA University**  
+
+👨‍💻 **Organizer:** **Abhishek Sharma**  
+🔗 [LinkedIn](https://www.linkedin.com/in/abhishek-sharma-19april1965/) | 📧 holaabhisheksharma@gmail.com  
+
+---  
+
+## 📌 Get Ready to Code!  
+🔥 **Challenge Starts:** **April 1st, 2025**  
+✅ **Join Now & Make Your Code Count!**
